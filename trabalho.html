@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabalho WEB</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        .cabecalho{
+            height: 100vh;
+            background-image: url(onepiecebackground.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-attachment: fixed;
+            padding-top: 1px;
+        }
+        .caixa{
+            border-radius: 50px;
+            box-shadow: 1px 1px 4px white, inset 1px 1px 4px white;
+            backdrop-filter: blur(100px);
+            height: 50%;
+            width: 50%;
+            margin: 120px auto;
+            padding: 50px;
+        }
+        p{
+            font-weight: bold;
+            text-align: justify;
+        }
+        .saiba_mais{
+            margin: 20px auto;
+        }
+        .menu{
+            padding: 2px;
+            margin: 20px auto;
+            backdrop-filter: blur(100px);
+            box-shadow: 1px 1px 4px white, inset 1px 1px 4px white;
+            height: 10vh;
+            width: 200vh;
+            border-radius: 70px;
+        }
+        .logo{
+            margin: 10px 10px;
+            height: 50px;
+        }
+        a{
+            font-weight: bold;
+            color: black;
+            text-decoration: none;
+            float: right;
+            margin: 50px;
+            margin-top: 25px;
+            margin-right: 100px;
+        }
+        .principal{
+            background-color: white;
+            height: 100vh
+        }
+        .container{
+            display: flex;
+            flex-wrap: wrap;
+            width: 1350px;
+            padding-top: 40px;
+            padding-left: 225px;
+        }
+        .cartao{
+            border: 5px solid;
+            border-radius: 10px;
+            margin: 25px;
+            text-align: center;
+            width: 250px;
+            height: 300px;
+        }
+        .janela{
+            background-image: url(logo2.jpg);
+            background-repeat: no-repeat;
+            height: 100vh;
+            width: 31vh;
+            float: left;
+        }
+        .rodape{
+            background-color: rgb(0, 174, 255);
+            height: 20vh;
+            text-align: center;
+            padding: 40px;
+        }
+    </style>
+</head>
+<body>
+    <div class="cabecalho">
+        <div class="menu">
+            <img class="logo" src="onepiecelogo.png" alt="One Piece Logo">
+            <a href="#">Conteúdo</a>
+            <a href="#">Sobre</a>
+            <a href="#">Contato</a>
+            <a href="#">Quadrinhos</a>
+        </div>
+        <div class="caixa">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta facilis iste fuga a, quis voluptate aliquam voluptates placeat ipsam corrupti ducimus alias repudiandae explicabo eum praesentium cupiditate magnam cum recusandae? Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta facilis iste fuga a, quis voluptate aliquam voluptates placeat ipsam corrupti ducimus alias repudiandae explicabo eum praesentium cupiditate magnam cum recusandae? Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta facilis iste fuga a, quis voluptate aliquam voluptates placeat ipsam corrupti ducimus alias repudiandae explicabo eum praesentium cupiditate magnam cum recusandae? Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta facilis iste fuga a, quis voluptate aliquam voluptates placeat ipsam corrupti ducimus alias repudiandae explicabo eum praesentium cupiditate magnam cum recusandae?</p>
+            <h2><a href="https://one-piece.com/index.html" target="_blank" class="saiba_mais">SAIBA MAIS...</a></h2>
+        </div>
+    </div>
+    <div class="principal">
+        <div class="janela">
+        </div>
+        <div class="container">
+            <div class="cartao" style="background-image: url(joyboy.webp); background-size: cover; background-position: center;"></div>
+            <div class="cartao" style="background-image: url(imuu.png); background-size: cover; background-position: center;"></div>
+            <div class="cartao" style="background-image: url(rogerd.webp); background-size: cover; background-position: top;"></div>
+            <div class="cartao" style="background-image: url(xebc.png); background-size: cover; background-position: center;"></div>
+            <div class="cartao" style="background-image: url(bb.png); background-size: cover; background-position: center;"></div>
+            <div class="cartao" style="background-image: url(shanks.webp); background-size: cover; background-position: top;"></div>
+        </div>
+    </div>
+    <div class="rodape">
+        <div class="creditos">
+            <h2>1° INFORMÁTICA</h2>
+            <h3>Aira Aquino & Erick Gomes</h3>
+        </div>
+    </div>
+</body>
+</html>
